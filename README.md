@@ -1,34 +1,32 @@
-# Hi 👋, I'm Guus
-#### Open-source software engineer
+# Hi, I'm Guus 👋
 
-----
+I'm an **OSS engineer at [Dockbox](https://github.com/Dockbox-OSS)** and a **software engineer at [OpenValue](https://openvalue.eu/)**.
 
-![languages](https://img.shields.io/static/v1?label=&message=languages:&color=36465D&logoColor=AAA&style=flat-square)
-![java](https://img.shields.io/static/v1?logo=openjdk&label=&message=Java&color=438eaa&logoColor=FFF&style=flat-square&link=)
-![kotlin](https://img.shields.io/static/v1?logo=kotlin&label=&message=Kotlin&color=438eaa&logoColor=FFF&style=flat-square)
-![typescript](https://img.shields.io/static/v1?logo=typescript&label=&message=Typescript&color=438eaa&logoColor=FFF&style=flat-square)
-![javascript](https://img.shields.io/static/v1?logo=javascript&label=&message=JavaScript&color=438eaa&logoColor=FFF&style=flat-square)
-![csharp](https://img.shields.io/static/v1?logo=csharp&label=&message=C%23&color=438eaa&logoColor=FFF&style=flat-square)
-<br>
-![tools](https://img.shields.io/static/v1?label=&message=frameworks:&color=36465D&logoColor=AAA&style=flat-square)
-![spring](https://img.shields.io/static/v1?logo=spring&label=&message=Spring&color=438eaa&logoColor=FFF&style=flat-square)
-![micronaut](https://img.shields.io/static/v1?logo=framework&label=&message=Micronaut&color=438eaa&logoColor=FFF&style=flat-square)
-![angular](https://img.shields.io/static/v1?logo=angular&label=&message=Angular&color=438eaa&logoColor=FFF&style=flat-square)
-<br>
-![tools](https://img.shields.io/static/v1?label=&message=tools:&color=36465D&logoColor=AAA&style=flat-square)
-![git](https://img.shields.io/static/v1?logo=git&label=&message=git&color=438eaa&logoColor=FFF&style=flat-square)
-![docker](https://img.shields.io/static/v1?logo=docker&label=&message=Docker&color=438eaa&logoColor=FFF&style=flat-square)
-![kubernetes](https://img.shields.io/static/v1?logo=kubernetes&label=&message=Kubernetes&color=438eaa&logoColor=FFF&style=flat-square)
-![azure](https://img.shields.io/static/v1?logo=microsoftazure&label=&message=Azure&color=438eaa&logoColor=FFF&style=flat-square)
-![atlassian](https://img.shields.io/static/v1?logo=atlassian&label=&message=Atlassian%20suite&color=438eaa&logoColor=FFF&style=flat-square)
-![intellif](https://img.shields.io/static/v1?logo=intellijidea&label=&message=IntelliJ%20IDEA&color=438eaa&logoColor=FFF&style=flat-square)
+I build APIs and cloud services on the JVM. I like working across the whole system, from designing how services exchange data to automating deployments on Azure.
 
-&#187; I’m currently working on several projects, primarily on <a href="https://github.com/Dockbox-OSS/Hartshorn">Hartshorn</a>. Want to know more? Send me a message!
+![Java](https://img.shields.io/badge/%E2%97%8F-Java-252D3B?style=flat&labelColor=BA5639) ![Kotlin](https://img.shields.io/badge/%E2%97%8F-Kotlin-252D3B?style=flat&labelColor=7654BA) ![Spring Boot](https://img.shields.io/badge/%E2%97%8F-Spring_Boot-252D3B?style=flat&labelColor=428246) ![Azure](https://img.shields.io/badge/%E2%97%8F-Azure-252D3B?style=flat&labelColor=24699C) ![Docker](https://img.shields.io/badge/%E2%97%8F-Docker-252D3B?style=flat&labelColor=287A91)
 
-----
+### Open source
 
-<a href="https://www.linkedin.com/in/guuslieben">
-  <img align="left" alt="Guus' LinkedIn" width="20px" src="https://simpleicons.now.sh/linkedin/495f7e" />
-</a>
+Most of my open-source time goes into **[Hartshorn](https://github.com/Dockbox-OSS/Hartshorn)**, a framework for building modular, testable applications on the JVM.
 
-| &nbsp;&nbsp;&nbsp; Website : [https://guuslieben.nl](https://guuslieben.nl) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; Open Source Work : _See below_ &#8628;
+Hartshorn helps you split an application into modules, wire their components together and manage how they start up and shut down. If you're curious about how it works, the [project README](https://github.com/Dockbox-OSS/Hartshorn#readme) walks through a small example.
+
+### My toolkit
+
+- **Backend** · Java, Kotlin, Spring Boot, Hibernate, REST APIs
+- **Frontend** · TypeScript, Angular, React
+- **Data** · PostgreSQL, SQL Server, MongoDB, Elasticsearch
+- **Cloud & infrastructure** · Azure, Docker, Kubernetes, Helm, Terraform
+- **Build & delivery** · Maven, GitHub Actions, GitLab CI/CD, Azure DevOps
+- **Testing** · JUnit, Jest, Jasmine
+
+### Teaching & mentoring
+
+One of my favourite parts of teaching is finding a way to explain the same idea to different people. That might mean working through a problem with another developer or turning it into something kids can try for themselves.
+
+---
+
+Want to talk about Java, open source or teaching? [Get in touch on LinkedIn](https://www.linkedin.com/in/guuslieben) or [visit my website](https://guuslieben.nl).
+
+![Running dinosaur](./dino.gif)
